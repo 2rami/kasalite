@@ -1,7 +1,7 @@
 [package]
 name = "kasalite"
 description = "KasaLite — a light, fast GUI terminal: splits, tabs, Korean IME, kitty and iTerm2 images, 120Hz. Draws with kasaterm's terminal engine."
-version = "0.3.3"
+version = "0.3.4"
 edition.workspace = true
 license.workspace = true
 repository.workspace = true
@@ -37,3 +37,6 @@ block2 = "0.6"
 objc2-foundation = { version = "0.3", features = ["NSString", "NSRunLoop", "NSObject", "NSGeometry", "NSDate"] }
 objc2-app-kit = { version = "0.3", features = ["NSResponder", "NSView", "NSEvent", "NSScreen", "NSWindow", "NSGraphicsContext", "objc2-quartz-core"] }
 objc2-quartz-core = { version = "0.3", features = ["CADisplayLink", "CAFrameRateRange", "CABase"] }
+
+[target.'cfg(windows)'.build-dependencies]
+winresource = "0.1"
